@@ -1,8 +1,6 @@
 import axios from 'axios';
 
 const handler = async (event, context) => {
-    const listId = 'b72717cbb6';
-    const apiKey = 'REMOVED_MAILCHIMP_KEY';
     const body = JSON.parse(event.body);
     console.log(body);
     const { email_address } = body;
