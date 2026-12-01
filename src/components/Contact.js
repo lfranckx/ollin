@@ -5,7 +5,6 @@ import * as Yup from 'yup';
 
 export default function Contact() {
     const [messageSent, handleMessageSent] = useState(false);
-    const [errorMessage, handleErrorMessage] = useState("");
     const serviceNum = process.env.REACT_APP_SERVICE_NUM;
     const templateNum = process.env.REACT_APP_TEMPLATE_NUM;
     const userId = process.env.REACT_APP_USER_ID;
